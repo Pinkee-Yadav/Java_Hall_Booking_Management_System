@@ -1,0 +1,6 @@
+AUD1768632032192|Grand Auditorium|AUDITORIUM|1000|300.0|Building A, Floor 1|Stage, Sound System, Projector, AC, WiFi|true
+BAN1768632032203|Royal Banquet Hall|BANQUET|300|100.0|Building B, Floor 2|Kitchen Access, Dining Tables, AC, Decorations|true
+MTG1768632032204|Executive Meeting Room|MEETING_ROOM|30|50.0|Building C, Floor 3|Whiteboard, Projector, Conference Table, WiFi|true
+AUD1768632219737|Grand Auditorium|AUDITORIUM|1000|300.0|Building A, Floor 1|Stage, Sound System, Projector, AC, WiFi|true
+BAN1768632219747|Royal Banquet Hall|BANQUET|300|100.0|Building B, Floor 2|Kitchen Access, Dining Tables, AC, Decorations|true
+MTG1768632219748|Executive Meeting Room|MEETING_ROOM|30|50.0|Building C, Floor 3|Whiteboard, Projector, Conference Table, WiFi|true

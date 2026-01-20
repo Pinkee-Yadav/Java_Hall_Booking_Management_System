@@ -1,0 +1,4 @@
+ADM1768632219702|admin|admin123|Admin User|admin@hallsymphony.com|1234567890|ADMIN|true|EMP001
+SCH1768632219724|scheduler|scheduler123|John Scheduler|scheduler@hallsymphony.com|1234567891|SCHEDULER|true|EMP002|Scheduling
+MGR1768632219728|manager|manager123|Mary Manager|manager@hallsymphony.com|1234567892|MANAGER|true|EMP003|Management
+CUS1768632219730|customer|customer123|Alice Customer|alice@example.com|9876543210|CUSTOMER|true|123 Main Street|2
